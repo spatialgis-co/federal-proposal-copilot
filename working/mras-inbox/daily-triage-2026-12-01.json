@@ -1,0 +1,130 @@
+[
+  {
+    "thread_id": "1a22dbf9c37ec5f9",
+    "subject": "Response Received: DOJ BOP - Medical Tort Claim Review - MRAS",
+    "email_type": "response_received",
+    "slug": "doj-bop-medical-tort-claim-review",
+    "date": "2026-12-01",
+    "triage": "SKIP_RESPONSE_RECEIVED",
+    "triage_reason": "Confirmation receipt — submission already processed outside tracked pipeline; no fill report in mras-runs/"
+  },
+  {
+    "thread_id": "1a22dbeecda24617",
+    "subject": "Response Received: DHS TSA - TITANS 2 - MRAS",
+    "email_type": "response_received",
+    "slug": "dhs-tsa-titans-2",
+    "date": "2026-12-01",
+    "triage": "SKIP_RESPONSE_RECEIVED",
+    "triage_reason": "Confirmation receipt — submission already processed outside tracked pipeline; no fill report in mras-runs/"
+  },
+  {
+    "thread_id": "1a22dbdcf9bcde11",
+    "subject": "Response Received: DOC NIST - Business Systems Support (BSS) - MRAS",
+    "email_type": "response_received",
+    "slug": "doc-nist-business-systems-support-bss",
+    "date": "2026-12-01",
+    "triage": "SKIP_RESPONSE_RECEIVED",
+    "triage_reason": "Confirmation receipt — submission already processed outside tracked pipeline; no fill report in mras-runs/"
+  },
+  {
+    "thread_id": "1a22dbcf11974352",
+    "subject": "Response Received: DOS - Consular Bidders Assessment Program - Market Research",
+    "email_type": "response_received",
+    "slug": "dos-consular-bidders-assessment-program",
+    "date": "2026-12-01",
+    "triage": "SKIP_RESPONSE_RECEIVED",
+    "triage_reason": "Confirmation receipt — submission already processed outside tracked pipeline; no fill report in mras-runs/"
+  },
+  {
+    "thread_id": "1a22dbc49cd32c57",
+    "subject": "Response Received: Army - OCAR Private Public Partnership Office (P3O) - MRAS",
+    "email_type": "response_received",
+    "slug": "army-ocar-private-public-partnership-office-p3o",
+    "date": "2026-12-01",
+    "triage": "SKIP_RESPONSE_RECEIVED",
+    "triage_reason": "Confirmation receipt — submission already processed outside tracked pipeline; no fill report in mras-runs/"
+  },
+  {
+    "thread_id": "1a22dbb381b93bab",
+    "subject": "Response Received: TREAS - IRS - Strategic Workforce Analysis - MRAS",
+    "email_type": "response_received",
+    "slug": "treas-irs-strategic-workforce-analysis",
+    "date": "2026-12-01",
+    "triage": "SKIP_RESPONSE_RECEIVED",
+    "triage_reason": "Confirmation receipt — submission already processed outside tracked pipeline; no fill report in mras-runs/"
+  },
+  {
+    "thread_id": "1a22dba59e1eac12",
+    "subject": "Response Received: OSW - DIA - Server Hardware Maintenance (HP and Dell Servers) - MRAS",
+    "email_type": "response_received",
+    "slug": "osw-dia-server-hardware-maintenance-hp-and-dell-servers",
+    "date": "2026-12-01",
+    "triage": "SKIP_RESPONSE_RECEIVED",
+    "triage_reason": "Confirmation receipt — submission already processed outside tracked pipeline; no fill report in mras-runs/"
+  },
+  {
+    "thread_id": "1a22c1ebf4944ec6",
+    "subject": "Reminder: GSA OGP - PQC Low Bandwidth - MRAS",
+    "email_type": "reminder",
+    "slug": "gsa-ogp-pqc-low-bandwidth",
+    "date": "2026-12-01",
+    "survey_url": "https://feedback.gsa.gov/jfe/form/SV_eVDIH4XH1oHurUG",
+    "survey_id": "SV_eVDIH4XH1oHurUG",
+    "due_date": "2026-12-09",
+    "description": "DoW/NIST PQC Ratcheting Protocol Working Group: post-quantum cryptography, ratchet-based networking protocols for secure comms in limited-bandwidth/intermittent-connectivity environments. Seeks input on PQC implementations, security capabilities, key management, interoperability, performance benchmarking.",
+    "triage": "DECLINE",
+    "triage_reason": "No capability match — post-quantum cryptography and ratchet-based networking protocol R&D; no GIS, geospatial, or IT services relevance. SpatialGIS has no cryptographic protocol expertise."
+  },
+  {
+    "thread_id": "1a22c1e7e416d506",
+    "subject": "Reminder: HHS CMS - Rapid Cycle Innovation Program 2.0 - MRAS",
+    "email_type": "reminder",
+    "slug": "hhs-cms-rapid-cycle-innovation-program-2-0",
+    "date": "2026-12-01",
+    "survey_url": "https://feedback.gsa.gov/jfe/form/SV_cUDCiLBNnUAKkdw",
+    "survey_id": "SV_cUDCiLBNnUAKkdw",
+    "due_date": "2026-12-01",
+    "description": "CMS healthcare program supporting care delivery model expansion, findings dissemination, best-practice institutionalization. Already reviewed 2026-11-22 — DECLINE. Due date is today.",
+    "triage": "SKIP_CLOSED",
+    "triage_reason": "Due date is today (2026-12-01) — effectively closed. Previously reviewed 2026-11-22 as DECLINE (healthcare program management, no SpatialGIS relevance)."
+  },
+  {
+    "thread_id": "1a22c1d4e4a7fc17",
+    "subject": "Reminder: DHS CBP - Enterprise Storage Monitoring Solution - MRAS",
+    "email_type": "reminder",
+    "slug": "dhs-cbp-enterprise-storage-monitoring-solution",
+    "date": "2026-12-01",
+    "survey_url": "https://feedback.gsa.gov/jfe/form/SV_5sPqhUzE9OhRYXk",
+    "survey_id": "SV_5sPqhUzE9OhRYXk",
+    "due_date": "2026-12-18",
+    "description": "Software, licenses and maintenance support for a centralized GUI/web-based tool to provision, monitor, configure, and maintain enterprise storage systems, hybrid clouds, and data infrastructure.",
+    "triage": "DECLINE",
+    "triage_reason": "Enterprise storage product/license requirement (storage monitoring software + licenses + maintenance). Requires storage vendor or reseller relationship (NetApp, Dell EMC, Pure Storage, etc.). SpatialGIS holds no storage product reseller agreements. Product-based, not services."
+  },
+  {
+    "thread_id": "1a22c1d056a1c585",
+    "subject": "Reminder: GSA ASD - USAF Enterprise Information Technology Support Services - MRAS",
+    "email_type": "reminder",
+    "slug": "gsa-asd-usaf-enterprise-information-technology-support-services",
+    "date": "2026-12-01",
+    "survey_url": "https://feedback.gsa.gov/jfe/form/SV_4TpPikgSmnLhVYO",
+    "survey_id": "SV_4TpPikgSmnLhVYO",
+    "due_date": "2026-12-04",
+    "description": "Full range of Lead Command responsibilities for HQ Air Combat Command (ACC): enterprise level management services, analysis and assessment support, training, capability development across ACC mission sets.",
+    "triage": "MAYBE",
+    "triage_reason": "Broad IT services label matches NAICS 541512/541519 and GSA MAS 54151S, but scope is HQ ACC mission management/analysis/training for a military command — likely requires cleared workforce with ACC command-level experience. No GIS angle. MAYBE with low confidence."
+  },
+  {
+    "thread_id": "1a22c7962ba69d04",
+    "subject": "GSA OCAS - IBM FileNet - MRAS",
+    "email_type": "new_invitation",
+    "slug": "gsa-ocas-ibm-filenet",
+    "date": "2026-12-01",
+    "survey_url": "https://feedback.gsa.gov/jfe/form/SV_1AqAztsbHKB8TWK",
+    "survey_id": "SV_1AqAztsbHKB8TWK",
+    "due_date": "2026-11-27",
+    "description": "IBM FileNet software subscription, maintenance, and support for PBGC.",
+    "triage": "SKIP_CLOSED",
+    "triage_reason": "Due date 2026-11-27 is in the past (today is 2026-12-01). Previously reviewed 2026-11-22 as DECLINE (IBM software maintenance — explicit decline keyword; requires IBM Business Partner status)."
+  }
+]
