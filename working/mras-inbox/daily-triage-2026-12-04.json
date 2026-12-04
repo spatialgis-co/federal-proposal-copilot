@@ -1,0 +1,86 @@
+[
+  {
+    "thread_id": "1a23d643de793580",
+    "subject": "Army USACE - Partnering Facilitation & Program Implementation - MRAS",
+    "date": "2026-12-03T19:31:47Z",
+    "due_date": "2026-12-10",
+    "survey_url": "https://feedback.gsa.gov/jfe/form/SV_063bq2ov4UWxHsG?Q_DL=4ibNM0x0SLYgEsI_063bq2ov4UWxHsG_CGC_UECgxvHXTgoBtbq&Q_CHL=email",
+    "survey_id": "SV_063bq2ov4UWxHsG",
+    "description": "Acquire 365-day independent partnering support for a Civil Works program, including organizational sensing, executive and stakeholder workshops, governance and escalation processes, M365-compatible tools, reporting, training, and transition of a sustainable Government-owned framework.",
+    "slug": "army-usace-partnering-facilitation-program-implementation",
+    "triage": "MAYBE",
+    "triage_reason": "Broad IT keyword(s): ['reporting']"
+  },
+  {
+    "thread_id": "1a23d99ba4de2378",
+    "subject": "USAF - Application and Portal Development and Maintenance - MRAS",
+    "date": "2026-12-03T20:30:05Z",
+    "due_date": "2026-12-10",
+    "survey_url": "https://feedback.gsa.gov/jfe/form/SV_cTsNURqPIILsGx0?Q_DL=icr6zndcwIcKmpX_cTsNURqPIILsGx0_CGC_f6qVPsSqyuBQuSW&Q_CHL=email",
+    "survey_id": "SV_cTsNURqPIILsGx0",
+    "description": "United States Special Operations Command Intelligence Directorate Identity Intelligence Operations Branch, Identity Intelligence Operations (I2O) Application & Portal Development/Maintenance (I2O A&PDM). The purpose of this task is to provide forensic software/tool development, migration, testing, documentation, integration, application, and maintenance of government off-the-shelf / commercial off-the-shelf software, SOFEX portal development software, web-based software, and SOFEX application development software in support of Identity Intelligence Operations and Exploitation (I2OE) activities.",
+    "slug": "usaf-application-and-portal-development-and-maintenance",
+    "triage": "MAYBE",
+    "triage_reason": "Broad IT keyword(s): ['application development']"
+  },
+  {
+    "thread_id": "1a23d98dbe16f64b",
+    "subject": "DOE - Program Management, Technical, and Analytical Supp - MRAS",
+    "date": "2026-12-03T20:29:01Z",
+    "due_date": "2026-12-10",
+    "survey_url": "https://feedback.gsa.gov/jfe/form/SV_8oft6rP5NKsPTjo?Q_DL=M6N1PNXtemf8ZN0_8oft6rP5NKsPTjo_CGC_0wyb6IPrYXbJfbQ&Q_CHL=email",
+    "survey_id": "SV_8oft6rP5NKsPTjo",
+    "description": "Information obtained from this notice will be used to support acquisition planning, determine the availability of capable sources, assess the feasibility of small business participation, and evaluate potential consolidation strategies for future procurements.",
+    "slug": "doe-program-management-technical-and-analytical-supp",
+    "triage": "DECLINE",
+    "triage_reason": "No capability keyword match \u2014 conservative decline"
+  },
+  {
+    "thread_id": "1a23d31f1ba54bc1",
+    "subject": "ED - Secretary's Secretary's Digital Communication Management Solution - MRAS",
+    "date": "2026-12-03T18:36:49Z",
+    "due_date": "2026-12-16",
+    "survey_url": "https://feedback.gsa.gov/jfe/form/SV_82Dqxnfht1zCtHU?Q_DL=gIu3vKr8Kzr3C4g_82Dqxnfht1zCtHU_CGC_WEuLNeQeGP20s9p&Q_CHL=email",
+    "survey_id": "SV_82Dqxnfht1zCtHU",
+    "description": "The U.S. Department of Education requires a secure, cloud-based digital subscription and communications management solution. The solution shall support up to 11,000,000 subscriber records and enable ED to create, approve, distribute, manage, and effectiveness.",
+    "slug": "ed-secretary-s-secretary-s-digital-communication-management-solution",
+    "triage": "DECLINE",
+    "triage_reason": "No capability keyword match \u2014 conservative decline"
+  },
+  {
+    "thread_id": "1a23cfb77ef8d60f",
+    "subject": "TREAS - IRS - Outreach Management Tool - MRAS",
+    "date": "2026-12-03T17:37:06Z",
+    "due_date": "2026-12-15",
+    "survey_url": "https://feedback.gsa.gov/jfe/form/SV_aY9cv7eoINHYYp8?Q_DL=ht4lD7OKozSZFYi_aY9cv7eoINHYYp8_CGC_5hmGMFeIo6ohEQA&Q_CHL=email",
+    "survey_id": "SV_aY9cv7eoINHYYp8",
+    "description": "The overall objective of this requirement is to optimize the Management Outreach Tool to better enable the Communications & Liaison (C&L) mission to strengthen relationships and mutual understanding between the IRS and its stakeholders through effective collaboration, communication.",
+    "slug": "treas-irs-outreach-management-tool",
+    "triage": "DECLINE",
+    "triage_reason": "No capability keyword match \u2014 conservative decline"
+  },
+  {
+    "thread_id": "1a23d156d3a478b0",
+    "subject": "TREAS - IRS - Enterprise Electronic Fax (EEFAX) - MRAS",
+    "date": "2026-12-03T18:05:33Z",
+    "due_date": "2026-12-15",
+    "survey_url": "https://feedback.gsa.gov/jfe/form/SV_dnHw1GDlu1IA3Wu?Q_DL=deYmEI3ynYcJZhU_dnHw1GDlu1IA3Wu_CGC_NNtlABcgU2CpFtP&Q_CHL=email",
+    "survey_id": "SV_dnHw1GDlu1IA3Wu",
+    "description": "The Information Technology Office of the Internal Revenue Service is seeking a software solution that shall provide centralized, automated, and customizable administration and reporting capabilities across the IRS enterprise FAXCOM server environment.",
+    "slug": "treas-irs-enterprise-electronic-fax-eefax",
+    "triage": "MAYBE",
+    "triage_reason": "Broad IT keyword(s): ['reporting']"
+  },
+  {
+    "thread_id": "1a23c5f44eb59d35",
+    "subject": "DHS - Network Engineering and Architecture Services - MRAS",
+    "date": "2026-12-03T14:46:19Z",
+    "due_date": "2026-12-08",
+    "survey_url": "https://feedback.gsa.gov/jfe/form/SV_3TY05Sd2KDx53cG?Q_DL=8G9Gkz861mIngYL_3TY05Sd2KDx53cG_CGC_tjCLVysvhm1Ideh&Q_CHL=email",
+    "survey_id": "SV_3TY05Sd2KDx53cG",
+    "description": "Obtain highly qualified network operations, engineering, and architecture support services for DHS OCIO CORE/NED in support of ONENET, LAN-A, and related enterprise network infrastructure.",
+    "slug": "dhs-network-engineering-and-architecture-services",
+    "triage": "DECLINE",
+    "triage_reason": "No capability keyword match \u2014 conservative decline"
+  }
+]

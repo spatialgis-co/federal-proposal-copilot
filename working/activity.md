@@ -286,3 +286,4 @@ Newest entries at the bottom. Read this file (or run `/status`) when returning t
 ## 2026-11-30 00:00 — mras-daily-triage — processed 0 new (last 24h empty; pipeline gap 2026-11-25 to 2026-11-29 noted: 7 unprocessed RFIs, all DECLINE on quick triage except DHS TSA TITANS 2 flagged for manual inspection), submitted 0, rejected 0, blocked 0 → working/mras-inbox/daily-queue-2026-11-30.md
 
 ## 2026-12-01 00:00 — mras-daily-triage — processed 12 emails (7 response-received confirmations, 2 DECLINE, 1 MAYBE, 2 SKIP_CLOSED), submitted 0, rejected 0, blocked 0 → working/mras-inbox/daily-queue-2026-12-01.md
+## 2026-12-04 00:00 — mras-daily-triage — processed 7 new, submitted 0, rejected 0, blocked 0 (3 MAYBE for human review, 4 DECLINE) → working/mras-inbox/daily-queue-2026-12-04.md
